@@ -49,8 +49,12 @@
 
 "𝘵𝘰 𝘵𝘩𝘦 𝘪𝘮𝘱𝘦𝘳𝘧𝘦𝘤𝘵 𝘵𝘰𝘮𝘰𝘳𝘳𝘰𝘸.."
 
+<img width="736" height="414" alt="b3d2b860-862a-47e6-81a3-5877f6d6daec" src="https://github.com/user-attachments/assets/2a3ccf08-7ceb-466e-8dba-f007f79286b4" />
+
+
 </td>
 <td width="48%">
+
 
 <h3>𓉸ྀི 𝑚𝑦 𝑓𝑖𝑐𝑡𝑖𝑜𝑛𝑎𝑙 𝑜𝑡ℎ𝑒𝑟𝑠</h3>
 ʚ 𝘝𝘢𝘳𝘬𝘢 | 𝘎𝘐 (𝘯𝘴)
