@@ -8,7 +8,7 @@
 
 <h2>  𝄞⨾𓍢ִ໋ I𝑟e𝑛e'𝑠 l𝑖t𝑡l𝑒 c𝑜r𝑛e𝑟..ㅤ♡ྀི ₊</h2>
 
- ♡ 𝘙𝘰𝘵 𝘋𝘢𝘶𝘨𝘩𝘵𝘦𝘳　·　♡ 𝘈𝘯𝘨𝘦𝘭'𝘴 𝘥𝘳𝘦𝘢𝘮　·　𝘗𝘰𝘭𝘬𝘢 𝘥𝘰𝘵𝘴 ♡ 
+ ♡ 𝘙𝘰𝘵 𝘋𝘢𝘶𝘨𝘩𝘵𝘦𝘳　·　♡ 𝘈𝘯𝘨𝘦𝘭'𝘴 𝘥𝘳𝘦𝘢𝘮　·　♡ 𝘋𝘦𝘢𝘵𝘩 
  
 <table width="100%">
 
@@ -128,6 +128,7 @@ morute
 
 - Varka — Genshin Impact
 - Gallagher — Honkai: Star Rail
+- Mydei — Honkai: Star Rail
 
 </details>
 
@@ -136,9 +137,9 @@ morute
 
 - Yvette Vasilisa
 - Aeverie Irene
-- Anastasia Sasha Bolkova
+- Eirlys Caiomhe
 - Ivelle Louise
-- Valentine's Cake Cookie
+
 
 </details>
 
