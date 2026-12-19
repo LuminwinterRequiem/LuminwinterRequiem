@@ -266,7 +266,14 @@ I found my own little world."</i>
  
 <img width="600" height="278" alt="c29bec0b-291b-4eef-8f52-a25227cb6cc4" src="https://github.com/user-attachments/assets/790463a8-e6e7-4ce1-9295-e6d0f366e5af" />
 
-<img width="736" height="1169" alt="Untitled29_20261219150916" src="https://github.com/user-attachments/assets/f4581774-35f6-4a50-9dce-6cf555dca9d8" />
+</div>
+
+<details>
+<summary>♡ Eirlys Caiomhe</summary>
+<img width="736" height="1169" alt="Untitled29_20261219150916" src="https://github.com/user-attachments/assets/ed31bc6d-974f-4f93-ad0b-4ad2bf82a350" />
+ unfinished design !! 
+</details>
+
 
 
 
