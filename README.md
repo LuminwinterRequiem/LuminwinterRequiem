@@ -1,5 +1,6 @@
 <img width="500" height="100" alt="2cfec984-5186-4430-8495-45e77cb87862" src="https://github.com/user-attachments/assets/d5ab9232-790f-4f8b-be78-72017855ec05" />
 
+![](https://komarev.com/ghpvc/?username=LuminwinterRequiem&color=e8a0bf&style=for-the-badge&label=ʚ₍ᐢ›̥̥̥༝‹̥̥̥ᐢ₎ɞ)
 
 <div align="center">
 
