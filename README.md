@@ -233,11 +233,16 @@ I found my own little world."</i>
 
 <img width="736" height="414" alt="5b48f301-f930-4543-89e9-52df4feed7d2" src="https://github.com/user-attachments/assets/3d0802af-71ea-489d-997e-7f40dff8e3a6" />
 
-𝑟𝑎𝑛𝑑𝑜𝑚 𝑦𝑢𝑚𝑒𝑎𝑟𝑡𝑠𝑠𝑠 (ﾉ*°▽°)ﾉ
+𝑟𝑎𝑛𝑑𝑜𝑚 𝑦𝑢𝑚𝑒𝑎𝑟𝑡𝑠/𝑜𝑐 𝑎𝑟𝑡𝑠𝑠 (ﾉ*°▽°)ﾉ
 
 <img width="735" height="490" alt="Untitled27_20261123204502" src="https://github.com/user-attachments/assets/a1091890-a462-4d85-8706-584f39d1b60e" />
 
 𝘎𝘢𝘭𝘭𝘈𝘦𝘷 𝘤𝘢𝘯𝘰𝘯!!! 
+
+<img width="735" height="722" alt="Untitled32_20261223201046" src="https://github.com/user-attachments/assets/0ed13ab0-dc5c-43cf-a0ac-294396fbf183" />
+
+𝘥𝘪𝘴 𝘪𝘴 𝘌𝘪𝘳𝘭𝘺𝘴 𝘊𝘢𝘪𝘰𝘮𝘩𝘦 (𝘮𝘺 𝘣𝘢𝘣𝘺) ♡♡
+
 
 
 
