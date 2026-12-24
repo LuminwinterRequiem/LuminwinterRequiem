@@ -206,7 +206,8 @@ I found my own little world."</i>
 <tr>
 <td width="52%" align="center">
 
-<img width="588" height="588" alt="IMG-20261106-WA0007" src="https://github.com/user-attachments/assets/40eb7b24-e2c0-41c5-926a-480a77fd1fcc" />
+<img width="1920" height="1912" alt="InShot_20261224_224251417" src="https://github.com/user-attachments/assets/603364b9-9501-40b0-b6e4-ef42c1376b21" />
+
 
 ִֶָ. ..𓂃 ࣪ ִֶָ🪽་༘࿐
 
@@ -215,6 +216,9 @@ I found my own little world."</i>
 <img width="736" height="414" alt="520b763d-5221-40c1-ac2f-4fab82398d04" src="https://github.com/user-attachments/assets/dd2288b5-1f20-417a-b295-40340049a233" />
 𝑉𝑎𝑟𝑘𝑎 𝑠𝑜𝑙𝑜 𝑑𝑒 𝑌𝑣𝑒𝑡𝑡𝑒
  (*´▽｀)ﾉﾉ
+
+ <img width="736" height="794" alt="7014765c-3d03-484a-85ad-010c93f437a7" src="https://github.com/user-attachments/assets/c58f5c9c-9cc3-44de-902e-d8c677e1e134" />
+
 
 </td>
 <td width="48%">
@@ -228,6 +232,9 @@ I found my own little world."</i>
 ˚｡ʚ𓊆୨୧𓊇ɞ｡˚
 
 <img width="736" height="736" alt="66bb0a08-6371-42b9-8c9e-166b2db21acb" src="https://github.com/user-attachments/assets/7ec1f5ce-ce9f-4858-971a-586bc3a2866a" />
+
+<img width="1920" height="1848" alt="InShot_20261224_224150713" src="https://github.com/user-attachments/assets/b3e289a9-4c6b-4584-bf6e-f385295f7220" />
+
 
 </td>
 </tr>
