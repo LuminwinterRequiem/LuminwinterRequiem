@@ -260,6 +260,11 @@ I found my own little world."</i>
 
 𝘴𝘪𝘭𝘭𝘺 𝘝𝘢𝘳𝘝𝘦𝘵𝘵𝘦 𝘢𝘳𝘵 𝘢𝘸𝘩𝘩 ♡
 
+<img width="736" height="561" alt="Untitled37_20261225225737" src="https://github.com/user-attachments/assets/442035f9-9177-4cf4-8b6b-be313437bd74" />
+
+𝘢𝘸𝘩𝘩 𝘸𝘢𝘳𝘮 𝘎𝘢𝘭𝘭𝘈𝘦𝘷 (*´˘`*)♡
+
+
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Serif&pause=1000&color=EBCBD8&width=435&lines=Asking+all+the+time+how+I+haven't+died%2C+;Long+hair+swinging+side+to+side%2C+;I+even+ask+myself+now+and+then%2C+;But+only+when+Im+stuck+inside+my+bed%2C+;The+pounding+left+me+with+a+quick+dead+end%2C+;Roses+around+me+had+becoming+my+friends%2C+;I+know+they+wish+that+I+was+in+the+ground%2C+;Even+in+death+I'm+gonna+stick+around.)](https://git.io/typing-svg)
 
