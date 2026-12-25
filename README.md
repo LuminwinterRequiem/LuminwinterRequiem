@@ -256,6 +256,9 @@ I found my own little world."</i>
 
 𝘩𝘪𝘴 𝘢𝘯𝘨𝘦𝘭 ♡
 
+<img width="735" height="794" alt="Untitled36_20261225202112" src="https://github.com/user-attachments/assets/270620af-b601-4d02-aaf8-e81f6be88885" />
+
+𝘴𝘪𝘭𝘭𝘺 𝘝𝘢𝘳𝘝𝘦𝘵𝘵𝘦 𝘢𝘳𝘵 𝘢𝘸𝘩𝘩 ♡
 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Serif&pause=1000&color=EBCBD8&width=435&lines=Asking+all+the+time+how+I+haven't+died%2C+;Long+hair+swinging+side+to+side%2C+;I+even+ask+myself+now+and+then%2C+;But+only+when+Im+stuck+inside+my+bed%2C+;The+pounding+left+me+with+a+quick+dead+end%2C+;Roses+around+me+had+becoming+my+friends%2C+;I+know+they+wish+that+I+was+in+the+ground%2C+;Even+in+death+I'm+gonna+stick+around.)](https://git.io/typing-svg)
