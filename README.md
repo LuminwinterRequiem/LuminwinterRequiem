@@ -252,6 +252,9 @@ I found my own little world."</i>
 
 𝘥𝘪𝘴 𝘪𝘴 𝘌𝘪𝘳𝘭𝘺𝘴 𝘊𝘢𝘪𝘰𝘮𝘩𝘦 (𝘮𝘺 𝘣𝘢𝘣𝘺) ♡♡
 
+<img width="652" height="793" alt="Untitled35_20261225170950" src="https://github.com/user-attachments/assets/45f7fd35-cdbf-496e-a929-a87a2c0b6871" />
+
+𝘩𝘪𝘴 𝘢𝘯𝘨𝘦𝘭 ♡
 
 
 
