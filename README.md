@@ -49,7 +49,8 @@
   </div>
 
 <div align="center">
- ##  ₐᵦₒᵤₜ ₘₑ ♡
+ <img width="1920" height="536" alt="InShot_20261231_222840702" src="https://github.com/user-attachments/assets/814ab75a-90fb-4ee7-a8b8-23e548234874" />
+
 
   I lovee it when people c*h with me!! I usually s-afk and my response is late ╥﹏╥ w2i always!! I'm not that talkative and introvert （；へ：）
 
