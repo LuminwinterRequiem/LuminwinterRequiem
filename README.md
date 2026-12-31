@@ -12,11 +12,11 @@
 
 <table>
 <tr>
-<td width="45%" align="center">
+<td width="55%" align="center">
 <img width="2000" height="2000" alt="Untitled43_20261231221834" src="https://github.com/user-attachments/assets/8d69c559-0ba6-42a6-9d8e-b6ac132ab4e9" />
 
 </td>
-<td width="55%" align="center">
+<td width="44%" align="center">
 
 ## ᵢₙₜᵣₒ𝒹ᵤ𝒸ₜᵢₒₙ ɞ
 
@@ -27,6 +27,7 @@
 ♡ 31/10 🎂
 
 ♡ 𝘪𝘴𝘵𝘱
+
 
 ♡(´｡•ㅅ•｡`)
 
@@ -51,12 +52,19 @@
 <div align="center">
  <img width="1920" height="536" alt="InShot_20261231_222840702" src="https://github.com/user-attachments/assets/814ab75a-90fb-4ee7-a8b8-23e548234874" />
 
+<details>
+  <summary>(*´ω`*)</summary>
 
   I lovee it when people c*h with me!! I usually s-afk and my response is late ╥﹏╥ w2i always!! I'm not that talkative and introvert （；へ：）
+  
+</details>
 
-  𝙗𝙤𝙪𝙣𝙙𝙖𝙧𝙞𝙚𝙨
+  <details>
+    <summary>ᵦₒᵤₙ𝒹ₐᵣᵢₑₛ ♡</summary>
  
 I sometimes can be sensitive sooo be careful some of your words!! 
+
+</details>
 
 </div>
 
