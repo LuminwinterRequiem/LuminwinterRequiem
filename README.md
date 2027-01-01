@@ -112,9 +112,31 @@ homo/hetero phobic, racist, problematic people, selfish, play victim, ego, and o
 </tr>
 </table>
 
+<img width="1920" height="936" alt="InShot_20270101_143558968" src="https://github.com/user-attachments/assets/c0c10ded-ea16-49c5-957d-8bdb8c9535d9" />
+
+<table>
+</tr>
+<td align="center" width="22%">
+  <img width="536" height="536" alt="Untitled42_20270101142444" src="https://github.com/user-attachments/assets/ad031953-db45-4e45-a57d-aa804a95dd28" />
+  
+</td>
+<td align="center" width="22%">
+  <img width="536" height="536" alt="Untitled42_20270101143051" src="https://github.com/user-attachments/assets/106531c0-66e9-4f6b-9fef-42a937f223f1" />
+  
+</td>
+<td align="center" width="22%">
+  <img width="536" height="536" alt="Untitled42_20270101142650" src="https://github.com/user-attachments/assets/107486e4-0af7-4b8f-82e7-24cbf5bba072" />
+
+</td>
+<td align="center" width="22%">
+  <img width="736" height="736" alt="Untitled42_20270101142617" src="https://github.com/user-attachments/assets/95165670-5bac-4476-bffc-c283dba61a81" />
+
+</td>
+</tr>
+</table>
+ 
 
 <img width="1920" height="1021" alt="InShot_20270101_143620644" src="https://github.com/user-attachments/assets/24278f07-3c23-4ef0-8715-eb6e963ab84b" />
-
 
 
 
