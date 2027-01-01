@@ -46,7 +46,8 @@
 
   
 
-  <img width="734" height="164" alt="6f3abbc8-a900-4a41-8990-9e61106bf994" src="https://github.com/user-attachments/assets/ab3bd360-bac7-4cad-8d1e-330f89b92157" />
+  <img width="2560" height="782" alt="InShot_20270101_143639055" src="https://github.com/user-attachments/assets/ee2dccdc-f091-4c24-be4f-7b4690edd721" />
+
 
 ଘ(੭*ˊᵕˋ)੭* ੈ♡‧₊˚
 
@@ -112,7 +113,8 @@ homo/hetero phobic, racist, problematic people, selfish, play victim, ego, and o
 </table>
 
 
-<img width="736" height="414" alt="c27ae145-19ab-43c0-9846-89d4a7d78ba2" src="https://github.com/user-attachments/assets/b4d7dcd9-7cd3-44c3-8b13-9ba8f2ddac60" />
+<img width="1920" height="1021" alt="InShot_20270101_143620644" src="https://github.com/user-attachments/assets/24278f07-3c23-4ef0-8715-eb6e963ab84b" />
+
 
 
 
