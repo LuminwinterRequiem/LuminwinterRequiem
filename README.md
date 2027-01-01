@@ -139,6 +139,4 @@ homo/hetero phobic, racist, problematic people, selfish, play victim, ego, and o
 <img width="1920" height="1021" alt="InShot_20270101_143620644" src="https://github.com/user-attachments/assets/24278f07-3c23-4ef0-8715-eb6e963ab84b" />
 
 
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Serif&pause=1000&color=EBCBD8&width=435&lines=Asking+all+the+time+how+I+haven't+died%2C+;Long+hair+swinging+side+to+side%2C+;I+even+ask+myself+now+and+then%2C+;But+only+when+Im+stuck+inside+my+bed%2C+;The+pounding+left+me+with+a+quick+dead+end%2C+;Roses+around+me+had+becoming+my+friends%2C+;I+know+they+wish+that+I+was+in+the+ground%2C+;Even+in+death+I'm+gonna+stick+around.)](https://git.io/typing-svg)
-
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Serif&duration=4000&pause=88&color=959FD6&width=435&lines=Every+single+night%2C+;I+pray+that+my+t*ts+are+sittin'+right%2C+;Moulin+Rouge%2C+my+corset+is+so+tight%2C+;babygirl+in+control%2C+I+feel+like+Nicole%2C+;and+every+single+day%2C+;I+wake+up+the+world+is+my+buffet%2C+;I+fly+out%2C+f*ck+up+another+stage%2C+;babygirl+in+control%2C+I+feel+like+Nicole)](https://git.io/typing-svg)
