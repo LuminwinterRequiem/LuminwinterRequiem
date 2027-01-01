@@ -29,6 +29,8 @@
 
 ♡ 𝘪𝘴𝘵𝘱
 
+♡ 𝘢𝘳𝘵𝘪𝘴𝘵
+
 
 ♡(´｡•ㅅ•｡`)
 
@@ -56,7 +58,12 @@
 <details>
   <summary>(*´ω`*)</summary>
 
-  I lovee it when people c*h with me!! I usually s-afk and my response is late ╥﹏╥ w2i always!! I'm not that talkative and I'm introvert （；へ：） 
+  I lovee it when people c*h with me!! I usually s-afk and my response is late ╥﹏╥ w2i always!! I'm not that talkative and I'm introvert （；へ：）
+
+anyways, I'm a friendly person and I don't bite trustt!! I can sometimes be awkward but I will try to make myself less awkward (◞‸◟ㆀ) 
+
+I actually love to hear anyone yapping or makes any dad jokes idk why but it makes me feel happy for no reason 
+(*´﹃｀*)
   
 </details>
 
@@ -64,6 +71,10 @@
     <summary>ᵦₒᵤₙ𝒹ₐᵣᵢₑₛ ♡</summary>
  
 I sometimes can be sensitive sooo be careful some of your words!! also please be kind and I will do the same to you ♡
+
+some freaky jokes can make me a little uncomf so yeah pls don't make any like overly freaky jokes to me (/□＼*)
+
+dear visitors, I hope you respect my boundaries!! 
 
 </details>
 
