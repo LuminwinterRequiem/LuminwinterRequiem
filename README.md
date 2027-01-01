@@ -72,13 +72,16 @@ I sometimes can be sensitive sooo be careful some of your words!! also please be
 <table>
 </tr>
 <td align="center" width="33%">
-  <img width="2000" height="2000" alt="Untitled43_20261231222201" src="https://github.com/user-attachments/assets/ad9e5403-379e-414b-bdfe-62176a9b62b8" />
+  <img width="2758" height="3072" alt="InShot_20270101_112020334" src="https://github.com/user-attachments/assets/6a0317b8-0183-4ee3-b7db-6e26ea328261" />
+
 </td>
 <td align="center" width="33%">
-  <img width="2000" height="2000" alt="Untitled43_20261231222235" src="https://github.com/user-attachments/assets/35af5d4d-3691-4d0a-8b1b-c5578de36d58" />
+  <img width="2903" height="3072" alt="InShot_20270101_112156497" src="https://github.com/user-attachments/assets/43bb65ab-e5d0-4125-b402-6874e05871ba" />
+
 </td>
 <td align="center" width="33%">
-  <img width="2000" height="2000" alt="Untitled43_20261231222257" src="https://github.com/user-attachments/assets/c271becb-f4f4-41fc-94ee-5275fc2d6506" />
+  <img width="2276" height="2560" alt="InShot_20270101_112352438" src="https://github.com/user-attachments/assets/4af264b6-71fd-485b-9432-a1c139850883" />
+
 </td>
 </tr>
 </table>
