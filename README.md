@@ -78,6 +78,13 @@ dear visitors, I hope you respect my boundaries!!
 
 </details>
 
+<details>
+  <summary>𝒻ₐₙ𝒹ₒₘₛ ᵢ'ₘ ᵢₙ !</summary>
+
+  hsr, genshin, silver palace, resident evil, rdr, pjsk, chiikawa, codename:Anastasia, limbus company and reverse:1999 ♡♡♡
+
+  </details>
+
 </div>
 
 <table>
