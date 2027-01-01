@@ -141,7 +141,27 @@ homo/hetero phobic, racist, problematic people, selfish, play victim, ego, and o
 </td>
 </tr>
 </table>
- 
+
+<details>
+    <summary>ₒ𝒸/ᵧᵤₘₑₐᵣₜₛₛ</summary>
+
+<img width="736" height="1169" alt="Untitled29_20261219150916" src="https://github.com/user-attachments/assets/a70583eb-8f0c-40fb-ae2e-87248b2f6363" />
+
+eirlys unfinished design bruh
+
+<img width="736" height="736" alt="Untitled42_20270101180219" src="https://github.com/user-attachments/assets/d7f9fcdc-64e0-42c8-bc39-b1bd528479e7" />
+I love you eirlys
+
+ <img width="652" height="793" alt="Untitled35_20261225170950" src="https://github.com/user-attachments/assets/552cd954-1f00-4a46-9aff-38f2c069a127" />
+MyLys ig
+
+<img width="735" height="794" alt="Untitled36_20261225202112" src="https://github.com/user-attachments/assets/4516a784-63d2-4121-8f41-88d039ff4a04" />
+!!! VarVette !!! 
+
+<img width="736" height="561" alt="Untitled37_20261225225737" src="https://github.com/user-attachments/assets/b0e44931-4265-4f28-a2ac-2ae7217c1495" />
+awhh GallAev
+
+</details>
 
 <img width="1920" height="1021" alt="InShot_20270101_143620644" src="https://github.com/user-attachments/assets/24278f07-3c23-4ef0-8715-eb6e963ab84b" />
 
