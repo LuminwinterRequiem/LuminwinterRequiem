@@ -143,7 +143,7 @@ homo/hetero phobic, racist, problematic people, selfish, play victim, ego, and o
 </table>
 
 <details>
-    <summary>ₒ𝒸/ᵧᵤₘₑₐᵣₜₛₛ</summary>
+    <summary>ₒ𝒸/ᵧᵤₘₑₐᵣₜₛₛ/ₛₒₙₐ</summary>
 
 <img width="736" height="1169" alt="Untitled29_20261219150916" src="https://github.com/user-attachments/assets/a70583eb-8f0c-40fb-ae2e-87248b2f6363" />
 
@@ -159,7 +159,9 @@ MyLys ig
 !!! VarVette !!! 
 
 <img width="736" height="561" alt="Untitled37_20261225225737" src="https://github.com/user-attachments/assets/b0e44931-4265-4f28-a2ac-2ae7217c1495" />
-awhh GallAev
+awhh 𝓰ₐₗₗₐₑᵥ
+<img width="2276" height="3072" alt="InShot_20270101_235515873" src="https://github.com/user-attachments/assets/c7d6dca3-b47c-4f74-9fd9-1afa3b1f5d69" />
+my sonaa (unfinished) 
 
 </details>
 
