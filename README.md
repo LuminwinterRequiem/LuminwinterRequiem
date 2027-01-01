@@ -165,5 +165,6 @@ awhh GallAev
 
 <img width="1920" height="1021" alt="InShot_20270101_143620644" src="https://github.com/user-attachments/assets/24278f07-3c23-4ef0-8715-eb6e963ab84b" />
 
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31iryntykov6fpqqrbe4ymkrpqv4&cover_image=true&theme=default&show_offline=false&background_color=eae6ff&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff)](https://github.com/kittinan/spotify-github-profile)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Serif&duration=4000&pause=88&color=959FD6&width=435&lines=Every+single+night%2C+;I+pray+that+my+t*ts+are+sittin'+right%2C+;Moulin+Rouge%2C+my+corset+is+so+tight%2C+;babygirl+in+control%2C+I+feel+like+Nicole%2C+;and+every+single+day%2C+;I+wake+up+the+world+is+my+buffet%2C+;I+fly+out%2C+f*ck+up+another+stage%2C+;babygirl+in+control%2C+I+feel+like+Nicole)](https://git.io/typing-svg)
