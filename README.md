@@ -81,9 +81,16 @@ dear visitors, I hope you respect my boundaries!!
 <details>
   <summary>𝒻ₐₙ𝒹ₒₘₛ ᵢ'ₘ ᵢₙ !</summary>
 
-  hsr, genshin, silver palace, resident evil, rdr, pjsk, chiikawa, codename:Anastasia, limbus company and reverse:1999 ♡♡♡
+  hsr, genshin, silver palace, resident evil, rdr, pjsk, chiikawa, codename:Anastasia, limbus company, reverse:1999, dead plate, homicipher and ddlc ♡♡
 
   </details>
+
+  <details>
+    <summary>𝒹ₙᵢ ₗᵢₛₜ</summary>
+  
+homo/hetero phobic, racist, problematic people, selfish, play victim, ego, and others basic dni 
+
+</details>
 
 </div>
 
