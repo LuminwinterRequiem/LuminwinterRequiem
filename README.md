@@ -5,9 +5,16 @@
 
   ![](https://komarev.com/ghpvc/?username=LuminwinterRequiem&color=e8a0bf&style=for-the-badge&label=ʚ₍ᐢ›̥̥̥༝‹̥̥̥ᐢ₎ɞ)
 
-⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
+
+<img width="55" height="55" alt="Untitled42_20270101143220" src="https://github.com/user-attachments/assets/c22e08d2-7249-4e22-9fa4-5428ec3fb179" />
+
+
+
 
   </div>
+
+
+
 
 
 <table>
@@ -21,7 +28,7 @@
 
 ## ᵢₙₜᵣₒ𝒹ᵤ𝒸ₜᵢₒₙ 
 
-♡ 𝘐𝘳𝘦𝘯𝘦
+♡ 𝘐𝘳𝘦𝘯𝘦/𝘳𝘦𝘯𝘦
 
 ♡ 𝘴𝘩𝘦 / 𝘩𝘦𝘳
 
